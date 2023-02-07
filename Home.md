@@ -1,26 +1,5 @@
 ### Jobis Android
 ---
-### XML Rule
-View | Id
--- | --
-TextView | tv
-EditText | et
-ImageView | img
-Button | btn
-CircularImageView | cmg
-RecyclerView | rv
-
-Layout | Id
--- | --
-ConstraintLayout | cl
-LinearLayout | ll
-
-etc | Id
--- | --
-BottomNavigation | bn
-Dialog | dlg
-GuideLine | gl
----
 ### Commit Rule
 CommitType | 설명
 -- | --
