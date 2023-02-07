@@ -1,8 +1,3 @@
-### Jobis Android
----
-### Commit Rule
-CommitType | 설명
--- | --
 ## Commit
 | Commit Type | Emoji | Description |
 | --- | --- | --- |
